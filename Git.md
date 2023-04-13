@@ -1,6 +1,5 @@
 # Version Control
 
-## Version Control
 Version Control kan worden beschouwd als een systeem voor het effectief beheren van verschillende versies van code gedurende de tijd. Naarmate een project vordert, ondergaat de code vaak verschillende wijzigingen en het is cruciaal om deze wijzigingen op een efficiënte manier te kunnen beheren. Git is de belangrijkste methode voor versiebeheer die hierbij wordt gebruikt.
 
 Bij het bouwen van de meeste applicaties werken grote teams tegelijkertijd aan verschillende componenten van de site op verschillende computers. Het is van cruciaal belang dat iedereen werkt met de meest recent bijgewerkte versie van de applicatie. Deze versie wordt opgeslagen op GitHub via Git. Met een "pull" verzoek kan je de laatste versie van de applicatie op jouw lokale computer kopiëren **( clonen )**. Als je vervolgens wijzigingen in de code aanbrengt om dingen te testen, hoef je je geen zorgen te maken dat de hele applicatie niet meer werkt, omdat elke versie van de code wordt opgeslagen zodra je deze naar de hoofd (master) tak pusht. Het is ook eenvoudig om een eerdere versie van de code terug te halen als dat nodig is.
