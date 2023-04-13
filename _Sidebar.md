@@ -12,7 +12,7 @@
 - [Version Control](https://github.com/svenzoutman/Blok-Tech-2023/wiki/Git)
 - [Local Dev Environment](https://github.com/svenzoutman/Blok-Tech-2023/wiki/Local)
 - [Linters and Standards](https://github.com/svenzoutman/Blok-Tech-2023/wiki/Linters)
-- [Deployment](https://github.com/svenzoutman/Blok-Tech-2023/wiki/Deployment)
+- [Command Line Interface (CLI)](https://github.com/svenzoutman/Blok-Tech-2023/wiki/Commandline)
 
 ## Server-side
 
