@@ -1,6 +1,6 @@
 # Job story
 
-Afbeelding
+<img width="687" alt="Situation" src="https://user-images.githubusercontent.com/56074363/231895051-14908b3b-7333-415c-8a96-221b1f63461c.png">
 
 ## Jobstories:
 
