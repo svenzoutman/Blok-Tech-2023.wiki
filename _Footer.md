@@ -1,1 +1,1 @@
-Wiki for Blok Tech | Sven Zoutman | Tech 1 |
+Wiki for Blok Tech | Sven Zoutman | TEC1 |
