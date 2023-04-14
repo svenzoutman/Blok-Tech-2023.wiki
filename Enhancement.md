@@ -12,11 +12,14 @@ Voor mijn eigen applicatie heb Web Video API gebruikt. Gebruikers die toegang he
 
 <img width="390" alt="Screenshot 2023-04-14 at 10 36 21" src="https://user-images.githubusercontent.com/56074363/231991001-16e1876f-00ba-4b3a-aaa0-8a35b3d37eea.png">
 
+
 ### Hoe ziet het eruit?
 
 **Met toegang tot Javascript.**
 
 <img width="569" alt="Screenshot 2023-04-14 at 10 32 21" src="https://user-images.githubusercontent.com/56074363/231991492-d84468fa-42f4-47b9-afdc-01ef85f2c18b.png">
+
+<br>
 
 **Zonder toegang tot Javascript**
 
